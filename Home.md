@@ -27,6 +27,7 @@ Front end:
 Back end:
 Database:
 2. Chức năng chính
+
 2.1 What ? why ? How ?
 + Tải file
 + Hiển thị file 
