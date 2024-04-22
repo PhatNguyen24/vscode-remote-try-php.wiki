@@ -1,6 +1,6 @@
 Nhóm: 
 Nội dung: Xây dựng work portfolio
-# Introduction:
+# Introduction
 
 why ?
 what ?
