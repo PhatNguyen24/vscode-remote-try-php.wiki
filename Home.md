@@ -22,13 +22,13 @@ how ?
 6. Sử dụng hệ quản lý CSDL, để xây dựng thực thể, thuộc tính, liên hệ. 
 
 # Web Developments
-1. Technologies:
+1. Technologies
 Front end:
 Back end:
 Database:
 2. Chức năng chính
 
-2.1 What ? why ? How ?
+ 2.1 What ? why ? How ?
 + Tải file
 + Hiển thị file 
 + Registration
