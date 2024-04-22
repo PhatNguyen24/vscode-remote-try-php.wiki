@@ -10,7 +10,7 @@ how ?
 1. Sơ cấp cấu trúc (Structural diagram)
 2. Sơ đồ chi tiết (Behavioral diagram) (sequence diagram, activity diagram...)
 
-# Database:
+# Database
 (6 bước)
 
 # Analysis
@@ -21,7 +21,7 @@ how ?
 5. Chuẩn hoá CSDL, 3NF
 6. Sử dụng hệ quản lý CSDL, để xây dựng thực thể, thuộc tính, liên hệ. 
 
-# Web Developments:
+# Web Developments
 1. Technologies:
 Front end:
 Back end:
