@@ -27,10 +27,18 @@ Front end:
 Back end:
 Database:
 2. Chức năng chính
-
-2.1.  What ? why ? How ?
+2.1 What ? why ? How ?
 + Tải file
 + Hiển thị file 
 + Registration
 + CURD môn học và tài liệu
 + Satistics (Thống kê)
+
+# Web Deployment:
++ Deploy web on Heroku
++ Link (URL) project on Heroku
+
+Note: Nộp bài tập lớn
++ Báo cáo (Report, deployment link)
++ Slides
++ Source code (before deployment)
